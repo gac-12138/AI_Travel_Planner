@@ -1,0 +1,2510 @@
+[
+    {
+        "id":  "seoul_001",
+        "name":  "景福宫",
+        "name_en":  "Gyeongbokgung Palace",
+        "district":  "钟路区",
+        "type":  "attraction",
+        "category":  "历史文化",
+        "description":  "首尔代表性宫殿，适合体验韩国传统文化。",
+        "tags":  [
+                     "历史",
+                     "文化",
+                     "拍照",
+                     "传统建筑"
+                 ],
+        "recommended_time":  [
+                                 "morning"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5796,
+        "lng":  126.977
+    },
+    {
+        "id":  "seoul_002",
+        "name":  "北村韩屋村",
+        "name_en":  "Bukchon Hanok Village",
+        "district":  "钟路区",
+        "type":  "attraction",
+        "category":  "传统街区",
+        "description":  "保存完整的韩屋建筑群，适合散步和拍照。",
+        "tags":  [
+                     "韩屋",
+                     "文化",
+                     "拍照",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5826,
+        "lng":  126.983
+    },
+    {
+        "id":  "seoul_003",
+        "name":  "仁寺洞",
+        "name_en":  "Insa-dong",
+        "district":  "钟路区",
+        "type":  "shopping",
+        "category":  "文化商业街",
+        "description":  "融合传统文化与现代商业的街区。",
+        "tags":  [
+                     "购物",
+                     "传统",
+                     "咖啡馆",
+                     "文化"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.574,
+        "lng":  126.985
+    },
+    {
+        "id":  "seoul_004",
+        "name":  "广藏市场",
+        "name_en":  "Gwangjang Market",
+        "district":  "钟路区",
+        "type":  "restaurant",
+        "category":  "传统市场",
+        "description":  "首尔著名传统市场，可体验韩国街头美食。",
+        "tags":  [
+                     "美食",
+                     "市场",
+                     "韩餐",
+                     "夜市"
+                 ],
+        "recommended_time":  [
+                                 "lunch",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.57,
+        "lng":  126.9996
+    },
+    {
+        "id":  "seoul_005",
+        "name":  "明洞",
+        "name_en":  "Myeong-dong",
+        "district":  "中区",
+        "type":  "shopping",
+        "category":  "商业街",
+        "description":  "首尔最热门的购物与美食区域。",
+        "tags":  [
+                     "购物",
+                     "美食",
+                     "夜生活",
+                     "游客热门"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5636,
+        "lng":  126.982
+    },
+    {
+        "id":  "seoul_006",
+        "name":  "南山首尔塔",
+        "name_en":  "N Seoul Tower",
+        "district":  "龙山区",
+        "type":  "attraction",
+        "category":  "城市观景",
+        "description":  "首尔地标性观景塔，可俯瞰城市夜景。",
+        "tags":  [
+                     "夜景",
+                     "约会",
+                     "拍照",
+                     "观景"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5512,
+        "lng":  126.9882
+    },
+    {
+        "id":  "seoul_007",
+        "name":  "弘大步行街",
+        "name_en":  "Hongdae Walking Street",
+        "district":  "麻浦区",
+        "type":  "shopping",
+        "category":  "年轻人街区",
+        "description":  "聚集潮流文化、街头表演与咖啡馆。",
+        "tags":  [
+                     "年轻人",
+                     "夜生活",
+                     "咖啡馆",
+                     "潮流"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "night"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5559,
+        "lng":  126.9238
+    },
+    {
+        "id":  "seoul_008",
+        "name":  "延南洞",
+        "name_en":  "Yeonnam-dong",
+        "district":  "麻浦区",
+        "type":  "cafe",
+        "category":  "文艺街区",
+        "description":  "首尔热门文艺咖啡馆聚集地。",
+        "tags":  [
+                     "咖啡馆",
+                     "文艺",
+                     "散步",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.562,
+        "lng":  126.9218
+    },
+    {
+        "id":  "seoul_009",
+        "name":  "圣水洞",
+        "name_en":  "Seongsu-dong",
+        "district":  "城东区",
+        "type":  "shopping",
+        "category":  "潮流街区",
+        "description":  "以工业风咖啡馆和潮牌店闻名。",
+        "tags":  [
+                     "潮流",
+                     "咖啡馆",
+                     "拍照",
+                     "年轻人"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5446,
+        "lng":  127.0557
+    },
+    {
+        "id":  "seoul_010",
+        "name":  "COEX Mall",
+        "name_en":  "COEX Mall",
+        "district":  "江南区",
+        "type":  "shopping",
+        "category":  "大型商场",
+        "description":  "韩国最大地下购物中心之一。",
+        "tags":  [
+                     "购物",
+                     "室内",
+                     "美食",
+                     "休闲"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  true,
+        "budget_level":  "high",
+        "lat":  37.5111,
+        "lng":  127.059
+    },
+    {
+        "id":  "seoul_011",
+        "name":  "Starfield Library",
+        "name_en":  "Starfield Library",
+        "district":  "江南区",
+        "type":  "attraction",
+        "category":  "网红图书馆",
+        "description":  "位于COEX内的开放式大型图书馆。",
+        "tags":  [
+                     "拍照",
+                     "室内",
+                     "书店",
+                     "网红"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.5109,
+        "lng":  127.0601
+    },
+    {
+        "id":  "seoul_012",
+        "name":  "梨泰院",
+        "name_en":  "Itaewon",
+        "district":  "龙山区",
+        "type":  "nightlife",
+        "category":  "国际街区",
+        "description":  "拥有国际餐厅与夜生活文化。",
+        "tags":  [
+                     "夜生活",
+                     "酒吧",
+                     "国际化",
+                     "美食"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  false,
+        "budget_level":  "high",
+        "lat":  37.5345,
+        "lng":  126.9946
+    },
+    {
+        "id":  "seoul_013",
+        "name":  "汉江公园",
+        "name_en":  "Hangang Park",
+        "district":  "永登浦区",
+        "type":  "attraction",
+        "category":  "自然休闲",
+        "description":  "适合骑行、野餐与欣赏夜景。",
+        "tags":  [
+                     "自然",
+                     "夜景",
+                     "野餐",
+                     "休闲"
+                 ],
+        "recommended_time":  [
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5283,
+        "lng":  126.9327
+    },
+    {
+        "id":  "seoul_014",
+        "name":  "乐天世界塔",
+        "name_en":  "Lotte World Tower",
+        "district":  "松坡区",
+        "type":  "attraction",
+        "category":  "现代地标",
+        "description":  "韩国最高建筑，可欣赏城市全景。",
+        "tags":  [
+                     "观景",
+                     "拍照",
+                     "现代",
+                     "夜景"
+                 ],
+        "recommended_time":  [
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "high",
+        "lat":  37.5125,
+        "lng":  127.1025
+    },
+    {
+        "id":  "seoul_015",
+        "name":  "乐天世界",
+        "name_en":  "Lotte World",
+        "district":  "松坡区",
+        "type":  "attraction",
+        "category":  "主题乐园",
+        "description":  "韩国著名大型室内外主题乐园。",
+        "tags":  [
+                     "游乐园",
+                     "情侣",
+                     "家庭",
+                     "娱乐"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  300,
+        "indoor":  true,
+        "budget_level":  "high",
+        "lat":  37.5111,
+        "lng":  127.0982
+    },
+    {
+        "id":  "seoul_016",
+        "name":  "昌德宫",
+        "name_en":  "Changdeokgung Palace",
+        "district":  "钟路区",
+        "type":  "attraction",
+        "category":  "历史文化",
+        "description":  "以宫殿建筑与后苑景观闻名，适合安排传统文化路线。",
+        "tags":  [
+                     "宫殿",
+                     "世界遗产",
+                     "历史",
+                     "庭园"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5794,
+        "lng":  126.991
+    },
+    {
+        "id":  "seoul_017",
+        "name":  "昌庆宫",
+        "name_en":  "Changgyeonggung Palace",
+        "district":  "钟路区",
+        "type":  "attraction",
+        "category":  "历史宫苑",
+        "description":  "氛围相对安静的古宫，适合与昌德宫或大学路组合游览。",
+        "tags":  [
+                     "宫殿",
+                     "历史",
+                     "庭园",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5799,
+        "lng":  126.9949
+    },
+    {
+        "id":  "seoul_018",
+        "name":  "宗庙",
+        "name_en":  "Jongmyo Shrine",
+        "district":  "钟路区",
+        "type":  "attraction",
+        "category":  "世界遗产",
+        "description":  "朝鲜王朝王室祭祀空间，适合了解韩国礼制与传统建筑。",
+        "tags":  [
+                     "世界遗产",
+                     "历史",
+                     "传统建筑",
+                     "安静"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5746,
+        "lng":  126.9941
+    },
+    {
+        "id":  "seoul_019",
+        "name":  "云岘宫",
+        "name_en":  "Unhyeongung Palace",
+        "district":  "钟路区",
+        "type":  "attraction",
+        "category":  "历史建筑",
+        "description":  "位于市中心的传统宅邸空间，适合短时间文化参观。",
+        "tags":  [
+                     "历史",
+                     "传统建筑",
+                     "韩屋",
+                     "文化"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.576,
+        "lng":  126.986
+    },
+    {
+        "id":  "seoul_020",
+        "name":  "西村",
+        "name_en":  "Seochon",
+        "district":  "钟路区",
+        "type":  "cafe",
+        "category":  "文艺街区",
+        "description":  "景福宫西侧的老街区，聚集独立小店、餐厅与韩屋咖啡馆。",
+        "tags":  [
+                     "咖啡馆",
+                     "文艺",
+                     "韩屋",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5793,
+        "lng":  126.9689
+    },
+    {
+        "id":  "seoul_021",
+        "name":  "三清洞",
+        "name_en":  "Samcheong-dong",
+        "district":  "钟路区",
+        "type":  "cafe",
+        "category":  "艺术街区",
+        "description":  "靠近北村和景福宫，适合逛画廊、咖啡馆与小型设计店。",
+        "tags":  [
+                     "咖啡馆",
+                     "画廊",
+                     "散步",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5847,
+        "lng":  126.9819
+    },
+    {
+        "id":  "seoul_022",
+        "name":  "益善洞韩屋街",
+        "name_en":  "Ikseon-dong Hanok Street",
+        "district":  "钟路区",
+        "type":  "cafe",
+        "category":  "韩屋街区",
+        "description":  "传统韩屋与现代餐饮店结合的热门小巷街区。",
+        "tags":  [
+                     "韩屋",
+                     "咖啡馆",
+                     "拍照",
+                     "约会"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5745,
+        "lng":  126.9897
+    },
+    {
+        "id":  "seoul_023",
+        "name":  "大学路",
+        "name_en":  "Daehangno",
+        "district":  "钟路区",
+        "type":  "nightlife",
+        "category":  "演出街区",
+        "description":  "以小剧场、街头演出和学生氛围闻名，适合夜间文化活动。",
+        "tags":  [
+                     "演出",
+                     "年轻人",
+                     "夜生活",
+                     "剧场"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5823,
+        "lng":  127.0031
+    },
+    {
+        "id":  "seoul_024",
+        "name":  "骆山公园",
+        "name_en":  "Naksan Park",
+        "district":  "钟路区",
+        "type":  "attraction",
+        "category":  "城市公园",
+        "description":  "沿首尔城郭可俯瞰城市景观，适合散步和看夜景。",
+        "tags":  [
+                     "公园",
+                     "城郭",
+                     "夜景",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5803,
+        "lng":  127.007
+    },
+    {
+        "id":  "seoul_025",
+        "name":  "东大门设计广场",
+        "name_en":  "Dongdaemun Design Plaza",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "设计建筑",
+        "description":  "首尔代表性现代建筑与设计文化空间，常见展览和活动。",
+        "tags":  [
+                     "建筑",
+                     "设计",
+                     "展览",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  37.5663,
+        "lng":  127.0094
+    },
+    {
+        "id":  "seoul_026",
+        "name":  "东大门市场",
+        "name_en":  "Dongdaemun Market",
+        "district":  "中区",
+        "type":  "shopping",
+        "category":  "批发商圈",
+        "description":  "服装、面料与夜间购物集中的大型商业区域。",
+        "tags":  [
+                     "购物",
+                     "服装",
+                     "夜市",
+                     "批发"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  37.5667,
+        "lng":  127.007
+    },
+    {
+        "id":  "seoul_027",
+        "name":  "南大门市场",
+        "name_en":  "Namdaemun Market",
+        "district":  "中区",
+        "type":  "restaurant",
+        "category":  "传统市场",
+        "description":  "首尔历史悠久的传统市场，适合体验小吃和本地采购氛围。",
+        "tags":  [
+                     "市场",
+                     "美食",
+                     "传统",
+                     "购物"
+                 ],
+        "recommended_time":  [
+                                 "lunch",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.5592,
+        "lng":  126.9777
+    },
+    {
+        "id":  "seoul_028",
+        "name":  "德寿宫",
+        "name_en":  "Deoksugung Palace",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "历史文化",
+        "description":  "位于市厅附近的宫殿，传统宫苑与近代建筑并存。",
+        "tags":  [
+                     "宫殿",
+                     "历史",
+                     "近代建筑",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5658,
+        "lng":  126.9751
+    },
+    {
+        "id":  "seoul_029",
+        "name":  "首尔路7017",
+        "name_en":  "Seoullo 7017",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "城市步道",
+        "description":  "由旧高架路改造的空中步道，适合连接首尔站周边行程。",
+        "tags":  [
+                     "步道",
+                     "城市更新",
+                     "拍照",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5569,
+        "lng":  126.9695
+    },
+    {
+        "id":  "seoul_030",
+        "name":  "清溪川",
+        "name_en":  "Cheonggyecheon Stream",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "城市水岸",
+        "description":  "贯穿市中心的溪流步道，适合轻松散步和夜间休闲。",
+        "tags":  [
+                     "散步",
+                     "夜景",
+                     "城市",
+                     "休闲"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5691,
+        "lng":  126.9787
+    },
+    {
+        "id":  "seoul_031",
+        "name":  "首尔市立美术馆",
+        "name_en":  "Seoul Museum of Art",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "美术馆",
+        "description":  "位于德寿宫石墙路附近的美术馆，适合安排室内艺术行程。",
+        "tags":  [
+                     "美术馆",
+                     "展览",
+                     "室内",
+                     "艺术"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.5641,
+        "lng":  126.9737
+    },
+    {
+        "id":  "seoul_032",
+        "name":  "文化站首尔284",
+        "name_en":  "Culture Station Seoul 284",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "复合文化空间",
+        "description":  "由旧首尔站建筑改造的文化空间，适合看展和建筑参观。",
+        "tags":  [
+                     "展览",
+                     "建筑",
+                     "室内",
+                     "文化"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.5559,
+        "lng":  126.9715
+    },
+    {
+        "id":  "seoul_033",
+        "name":  "南山谷韩屋村",
+        "name_en":  "Namsangol Hanok Village",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "传统文化",
+        "description":  "展示传统韩屋与民俗文化的城市文化空间。",
+        "tags":  [
+                     "韩屋",
+                     "传统",
+                     "文化",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5593,
+        "lng":  126.9946
+    },
+    {
+        "id":  "seoul_034",
+        "name":  "南山公园",
+        "name_en":  "Namsan Park",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "自然休闲",
+        "description":  "围绕南山的城市公园，可与南山首尔塔组合安排。",
+        "tags":  [
+                     "公园",
+                     "自然",
+                     "徒步",
+                     "夜景"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5509,
+        "lng":  126.9909
+    },
+    {
+        "id":  "seoul_035",
+        "name":  "Leeum三星美术馆",
+        "name_en":  "Leeum Museum of Art",
+        "district":  "龙山区",
+        "type":  "attraction",
+        "category":  "美术馆",
+        "description":  "展示传统与现代艺术的代表性美术馆，适合艺术爱好者。",
+        "tags":  [
+                     "美术馆",
+                     "艺术",
+                     "室内",
+                     "设计"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  37.5384,
+        "lng":  126.999
+    },
+    {
+        "id":  "seoul_036",
+        "name":  "国立中央博物馆",
+        "name_en":  "National Museum of Korea",
+        "district":  "龙山区",
+        "type":  "attraction",
+        "category":  "博物馆",
+        "description":  "韩国代表性国家级博物馆，适合系统了解历史与文物。",
+        "tags":  [
+                     "博物馆",
+                     "历史",
+                     "室内",
+                     "文化"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.5238,
+        "lng":  126.9804
+    },
+    {
+        "id":  "seoul_037",
+        "name":  "国立韩文博物馆",
+        "name_en":  "National Hangeul Museum",
+        "district":  "龙山区",
+        "type":  "attraction",
+        "category":  "博物馆",
+        "description":  "介绍韩文发展与文字文化的专题博物馆。",
+        "tags":  [
+                     "博物馆",
+                     "韩文",
+                     "文化",
+                     "室内"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.5214,
+        "lng":  126.9803
+    },
+    {
+        "id":  "seoul_038",
+        "name":  "龙山家族公园",
+        "name_en":  "Yongsan Family Park",
+        "district":  "龙山区",
+        "type":  "attraction",
+        "category":  "城市公园",
+        "description":  "靠近国立中央博物馆的安静公园，适合放慢节奏散步。",
+        "tags":  [
+                     "公园",
+                     "家庭",
+                     "散步",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5217,
+        "lng":  126.9847
+    },
+    {
+        "id":  "seoul_039",
+        "name":  "解放村",
+        "name_en":  "Haebangchon",
+        "district":  "龙山区",
+        "type":  "cafe",
+        "category":  "坡地街区",
+        "description":  "位于南山附近的个性街区，聚集小餐馆、咖啡馆与观景点。",
+        "tags":  [
+                     "咖啡馆",
+                     "散步",
+                     "夜景",
+                     "文艺"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5447,
+        "lng":  126.9872
+    },
+    {
+        "id":  "seoul_040",
+        "name":  "汉南洞",
+        "name_en":  "Hannam-dong",
+        "district":  "龙山区",
+        "type":  "shopping",
+        "category":  "精品街区",
+        "description":  "聚集设计店、画廊、咖啡馆和餐厅的精致街区。",
+        "tags":  [
+                     "购物",
+                     "画廊",
+                     "咖啡馆",
+                     "潮流"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "high",
+        "lat":  37.5345,
+        "lng":  127.0026
+    },
+    {
+        "id":  "seoul_041",
+        "name":  "汝矣岛汉江公园",
+        "name_en":  "Yeouido Hangang Park",
+        "district":  "永登浦区",
+        "type":  "attraction",
+        "category":  "江畔公园",
+        "description":  "首尔热门汉江休闲区域，适合骑行、野餐和看夜景。",
+        "tags":  [
+                     "汉江",
+                     "野餐",
+                     "夜景",
+                     "骑行"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5262,
+        "lng":  126.9347
+    },
+    {
+        "id":  "seoul_042",
+        "name":  "63大厦",
+        "name_en":  "63 Building",
+        "district":  "永登浦区",
+        "type":  "attraction",
+        "category":  "城市观景",
+        "description":  "汝矣岛地标建筑，可结合汉江和金融区景观安排。",
+        "tags":  [
+                     "观景",
+                     "地标",
+                     "室内",
+                     "亲子"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "high",
+        "lat":  37.5193,
+        "lng":  126.9403
+    },
+    {
+        "id":  "seoul_043",
+        "name":  "The Hyundai Seoul",
+        "name_en":  "The Hyundai Seoul",
+        "district":  "永登浦区",
+        "type":  "shopping",
+        "category":  "大型百货",
+        "description":  "汝矣岛现代化百货空间，适合购物、美食和室内休闲。",
+        "tags":  [
+                     "购物",
+                     "美食",
+                     "室内",
+                     "百货"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  true,
+        "budget_level":  "high",
+        "lat":  37.5259,
+        "lng":  126.9283
+    },
+    {
+        "id":  "seoul_044",
+        "name":  "汝矣岛公园",
+        "name_en":  "Yeouido Park",
+        "district":  "永登浦区",
+        "type":  "attraction",
+        "category":  "城市公园",
+        "description":  "位于商务区中心的大型公园，适合短途散步和休息。",
+        "tags":  [
+                     "公园",
+                     "散步",
+                     "休闲",
+                     "城市"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5216,
+        "lng":  126.924
+    },
+    {
+        "id":  "seoul_045",
+        "name":  "纛岛汉江公园",
+        "name_en":  "Ttukseom Hangang Park",
+        "district":  "广津区",
+        "type":  "attraction",
+        "category":  "江畔公园",
+        "description":  "交通便利的汉江公园，适合水岸散步、运动和夜间休闲。",
+        "tags":  [
+                     "汉江",
+                     "运动",
+                     "夜景",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5315,
+        "lng":  127.0678
+    },
+    {
+        "id":  "seoul_046",
+        "name":  "儿童大公园",
+        "name_en":  "Seoul Children\u0027s Grand Park",
+        "district":  "广津区",
+        "type":  "attraction",
+        "category":  "亲子公园",
+        "description":  "适合家庭出游的城市公园，空间开阔、节奏轻松。",
+        "tags":  [
+                     "亲子",
+                     "公园",
+                     "家庭",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5499,
+        "lng":  127.0818
+    },
+    {
+        "id":  "seoul_047",
+        "name":  "建大美食街",
+        "name_en":  "Konkuk University Food Street",
+        "district":  "广津区",
+        "type":  "restaurant",
+        "category":  "美食街区",
+        "description":  "靠近建国大学的热闹餐饮区，适合晚餐和朋友聚会。",
+        "tags":  [
+                     "美食",
+                     "年轻人",
+                     "夜生活",
+                     "聚餐"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5405,
+        "lng":  127.0693
+    },
+    {
+        "id":  "seoul_048",
+        "name":  "首尔森林",
+        "name_en":  "Seoul Forest",
+        "district":  "城东区",
+        "type":  "attraction",
+        "category":  "自然休闲",
+        "description":  "城东区代表性大型公园，适合散步、野餐和与圣水洞组合行程。",
+        "tags":  [
+                     "公园",
+                     "自然",
+                     "野餐",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5444,
+        "lng":  127.0374
+    },
+    {
+        "id":  "seoul_049",
+        "name":  "狎鸥亭罗德奥街",
+        "name_en":  "Apgujeong Rodeo Street",
+        "district":  "江南区",
+        "type":  "shopping",
+        "category":  "潮流商圈",
+        "description":  "江南代表性时尚街区，聚集品牌店、餐厅与美容相关店铺。",
+        "tags":  [
+                     "购物",
+                     "时尚",
+                     "美容",
+                     "潮流"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "high",
+        "lat":  37.5273,
+        "lng":  127.0404
+    },
+    {
+        "id":  "seoul_050",
+        "name":  "新沙洞林荫路",
+        "name_en":  "Garosu-gil",
+        "district":  "江南区",
+        "type":  "cafe",
+        "category":  "时尚街区",
+        "description":  "以精品店、咖啡馆和街拍氛围闻名的江南街区。",
+        "tags":  [
+                     "咖啡馆",
+                     "购物",
+                     "拍照",
+                     "时尚"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "high",
+        "lat":  37.5207,
+        "lng":  127.0228
+    },
+    {
+        "id":  "seoul_051",
+        "name":  "奉恩寺",
+        "name_en":  "Bongeunsa Temple",
+        "district":  "江南区",
+        "type":  "attraction",
+        "category":  "寺庙文化",
+        "description":  "位于COEX附近的传统寺庙，可在现代商圈中体验安静空间。",
+        "tags":  [
+                     "寺庙",
+                     "传统",
+                     "文化",
+                     "安静"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5142,
+        "lng":  127.057
+    },
+    {
+        "id":  "seoul_052",
+        "name":  "江南站地下购物街",
+        "name_en":  "Gangnam Station Underground Shopping Center",
+        "district":  "江南区",
+        "type":  "shopping",
+        "category":  "地下商街",
+        "description":  "江南站周边交通便利的地下购物区域，适合雨天或碎片时间购物。",
+        "tags":  [
+                     "购物",
+                     "室内",
+                     "美妆",
+                     "交通便利"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  37.4981,
+        "lng":  127.028
+    },
+    {
+        "id":  "seoul_053",
+        "name":  "岛山公园",
+        "name_en":  "Dosan Park",
+        "district":  "江南区",
+        "type":  "attraction",
+        "category":  "城市公园",
+        "description":  "靠近狎鸥亭的安静公园，周边有餐厅、咖啡馆和设计店。",
+        "tags":  [
+                     "公园",
+                     "散步",
+                     "咖啡馆",
+                     "江南"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5244,
+        "lng":  127.0355
+    },
+    {
+        "id":  "seoul_054",
+        "name":  "盘浦汉江公园",
+        "name_en":  "Banpo Hangang Park",
+        "district":  "瑞草区",
+        "type":  "attraction",
+        "category":  "江畔公园",
+        "description":  "位于盘浦大桥附近的汉江公园，适合夜景、散步和野餐。",
+        "tags":  [
+                     "汉江",
+                     "夜景",
+                     "野餐",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5086,
+        "lng":  126.9963
+    },
+    {
+        "id":  "seoul_055",
+        "name":  "首尔艺术殿堂",
+        "name_en":  "Seoul Arts Center",
+        "district":  "瑞草区",
+        "type":  "attraction",
+        "category":  "演出展览",
+        "description":  "综合艺术文化空间，适合音乐会、展览和室内文化行程。",
+        "tags":  [
+                     "演出",
+                     "展览",
+                     "艺术",
+                     "室内"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  37.4803,
+        "lng":  127.0116
+    },
+    {
+        "id":  "seoul_056",
+        "name":  "良才市民之森",
+        "name_en":  "Yangjae Citizens\u0027 Forest",
+        "district":  "瑞草区",
+        "type":  "attraction",
+        "category":  "自然公园",
+        "description":  "树木密集的城市森林型公园，适合轻徒步和放松散步。",
+        "tags":  [
+                     "公园",
+                     "自然",
+                     "散步",
+                     "安静"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.4707,
+        "lng":  127.035
+    },
+    {
+        "id":  "seoul_057",
+        "name":  "石村湖",
+        "name_en":  "Seokchon Lake",
+        "district":  "松坡区",
+        "type":  "attraction",
+        "category":  "湖畔休闲",
+        "description":  "环绕乐天世界周边的湖畔步道，适合散步和拍照。",
+        "tags":  [
+                     "湖景",
+                     "散步",
+                     "拍照",
+                     "约会"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5095,
+        "lng":  127.1045
+    },
+    {
+        "id":  "seoul_058",
+        "name":  "奥林匹克公园",
+        "name_en":  "Olympic Park",
+        "district":  "松坡区",
+        "type":  "attraction",
+        "category":  "大型公园",
+        "description":  "空间开阔的大型公园，适合自然散步、拍照和活动观演。",
+        "tags":  [
+                     "公园",
+                     "运动",
+                     "拍照",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5217,
+        "lng":  127.1217
+    },
+    {
+        "id":  "seoul_059",
+        "name":  "可乐市场",
+        "name_en":  "Garak Market",
+        "district":  "松坡区",
+        "type":  "restaurant",
+        "category":  "大型市场",
+        "description":  "以农水产品和本地市场氛围闻名，适合偏本地化的美食体验。",
+        "tags":  [
+                     "市场",
+                     "美食",
+                     "本地",
+                     "海鲜"
+                 ],
+        "recommended_time":  [
+                                 "lunch",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  37.4931,
+        "lng":  127.1112
+    },
+    {
+        "id":  "seoul_060",
+        "name":  "蚕室汉江公园",
+        "name_en":  "Jamsil Hangang Park",
+        "district":  "松坡区",
+        "type":  "attraction",
+        "category":  "江畔公园",
+        "description":  "靠近蚕室商圈的汉江公园，适合骑行、散步和看江景。",
+        "tags":  [
+                     "汉江",
+                     "骑行",
+                     "散步",
+                     "江景"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5208,
+        "lng":  127.087
+    },
+    {
+        "id":  "seoul_061",
+        "name":  "望远市场",
+        "name_en":  "Mangwon Market",
+        "district":  "麻浦区",
+        "type":  "restaurant",
+        "category":  "传统市场",
+        "description":  "麻浦区人气传统市场，适合小吃、轻食和本地生活体验。",
+        "tags":  [
+                     "市场",
+                     "美食",
+                     "小吃",
+                     "本地"
+                 ],
+        "recommended_time":  [
+                                 "lunch",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  37.5565,
+        "lng":  126.9067
+    },
+    {
+        "id":  "seoul_062",
+        "name":  "望远汉江公园",
+        "name_en":  "Mangwon Hangang Park",
+        "district":  "麻浦区",
+        "type":  "attraction",
+        "category":  "江畔公园",
+        "description":  "可与望远市场组合的汉江公园，适合野餐和傍晚散步。",
+        "tags":  [
+                     "汉江",
+                     "野餐",
+                     "散步",
+                     "夜景"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5558,
+        "lng":  126.8978
+    },
+    {
+        "id":  "seoul_063",
+        "name":  "庆义线森林路",
+        "name_en":  "Gyeongui Line Forest Park",
+        "district":  "麻浦区",
+        "type":  "attraction",
+        "category":  "城市绿道",
+        "description":  "由旧铁路空间改造的线性公园，适合连接弘大、延南洞周边行程。",
+        "tags":  [
+                     "散步",
+                     "公园",
+                     "文艺",
+                     "城市更新"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  37.5595,
+        "lng":  126.924
+    },
+    {
+        "id":  "seoul_064",
+        "name":  "上岩DMC",
+        "name_en":  "Sangam Digital Media City",
+        "district":  "麻浦区",
+        "type":  "attraction",
+        "category":  "现代产业区",
+        "description":  "媒体与内容产业聚集区，适合对韩流、电视台和现代城市景观感兴趣的游客。",
+        "tags":  [
+                     "韩流",
+                     "现代",
+                     "城市",
+                     "媒体"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5793,
+        "lng":  126.8895
+    },
+    {
+        "id":  "seoul_065",
+        "name":  "梨花女子大学商圈",
+        "name_en":  "Ewha Womans University Shopping Street",
+        "district":  "西大门区",
+        "type":  "shopping",
+        "category":  "校园商圈",
+        "description":  "围绕大学形成的购物与餐饮区域，适合平价购物和校园周边散步。",
+        "tags":  [
+                     "购物",
+                     "校园",
+                     "美食",
+                     "年轻人"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  37.5585,
+        "lng":  126.9459
+    },
+    {
+        "id":  "busan_001",
+        "name":  "海云台海水浴场",
+        "name_en":  "Haeundae Beach",
+        "district":  "海云台区",
+        "type":  "attraction",
+        "category":  "海滨休闲",
+        "description":  "釜山代表性城市海滩，适合看海、散步和安排海云台周边行程。",
+        "tags":  [
+                     "釜山",
+                     "海滩",
+                     "散步",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1587,
+        "lng":  129.1604
+    },
+    {
+        "id":  "busan_002",
+        "name":  "冬柏岛",
+        "name_en":  "Dongbaekseom Island",
+        "district":  "海云台区",
+        "type":  "attraction",
+        "category":  "海岸步道",
+        "description":  "釜山海云台西侧的海岸公园，可沿步道欣赏海景、灯塔和广安大桥远景。",
+        "tags":  [
+                     "釜山",
+                     "海景",
+                     "散步",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1527,
+        "lng":  129.1526
+    },
+    {
+        "id":  "busan_003",
+        "name":  "BUSAN X the SKY",
+        "name_en":  "BUSAN X the SKY",
+        "district":  "海云台区",
+        "type":  "attraction",
+        "category":  "城市观景台",
+        "description":  "位于海云台LCT地标塔的高层观景台，适合俯瞰釜山海岸线和城市景观。",
+        "tags":  [
+                     "釜山",
+                     "观景",
+                     "室内",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "high",
+        "lat":  35.1603,
+        "lng":  129.1696
+    },
+    {
+        "id":  "busan_004",
+        "name":  "海云台蓝线公园",
+        "name_en":  "Haeundae Blue Line Park",
+        "district":  "海云台区",
+        "type":  "attraction",
+        "category":  "海岸观光列车",
+        "description":  "釜山海云台沿海旧铁路改造的观光路线，连接尾浦、青沙浦和松亭一带。",
+        "tags":  [
+                     "釜山",
+                     "海景",
+                     "观光列车",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  35.1617,
+        "lng":  129.1715
+    },
+    {
+        "id":  "busan_005",
+        "name":  "青沙浦踏石展望台",
+        "name_en":  "Cheongsapo Daritdol Observatory",
+        "district":  "海云台区",
+        "type":  "attraction",
+        "category":  "海上展望台",
+        "description":  "釜山青沙浦海岸的透明地板展望台，可近距离看海岸、灯塔和礁石景观。",
+        "tags":  [
+                     "釜山",
+                     "海景",
+                     "展望台",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1604,
+        "lng":  129.1912
+    },
+    {
+        "id":  "busan_006",
+        "name":  "松亭海水浴场",
+        "name_en":  "Songjeong Beach",
+        "district":  "海云台区",
+        "type":  "attraction",
+        "category":  "海滨休闲",
+        "description":  "釜山东部较轻松的海滩，适合冲浪、看海和与蓝线公园组合游玩。",
+        "tags":  [
+                     "釜山",
+                     "海滩",
+                     "冲浪",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1785,
+        "lng":  129.1995
+    },
+    {
+        "id":  "busan_007",
+        "name":  "广安里海水浴场",
+        "name_en":  "Gwangalli Beach",
+        "district":  "水营区",
+        "type":  "attraction",
+        "category":  "夜景海滩",
+        "description":  "釜山人气海滩，可正面欣赏广安大桥，夜景、咖啡馆和海边散步都很适合。",
+        "tags":  [
+                     "釜山",
+                     "夜景",
+                     "海滩",
+                     "咖啡馆"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1532,
+        "lng":  129.1187
+    },
+    {
+        "id":  "busan_008",
+        "name":  "广安大桥",
+        "name_en":  "Gwangan Bridge",
+        "district":  "水营区",
+        "type":  "attraction",
+        "category":  "城市夜景",
+        "description":  "釜山代表性海上大桥，适合在广安里海边远眺夜景和拍城市海岸照片。",
+        "tags":  [
+                     "釜山",
+                     "夜景",
+                     "地标",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1538,
+        "lng":  129.1286
+    },
+    {
+        "id":  "busan_009",
+        "name":  "F1963",
+        "name_en":  "F1963",
+        "district":  "水营区",
+        "type":  "cafe",
+        "category":  "复合文化空间",
+        "description":  "釜山旧工厂改造的文化空间，集合展览、书店、咖啡和工业风建筑氛围。",
+        "tags":  [
+                     "釜山",
+                     "咖啡馆",
+                     "展览",
+                     "城市更新"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  35.1765,
+        "lng":  129.1156
+    },
+    {
+        "id":  "busan_010",
+        "name":  "民乐水边公园",
+        "name_en":  "Millak Waterfront Park",
+        "district":  "水营区",
+        "type":  "attraction",
+        "category":  "海滨公园",
+        "description":  "釜山广安里附近的海滨休闲空间，适合看海、看桥和安排夜间散步。",
+        "tags":  [
+                     "釜山",
+                     "海景",
+                     "夜景",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1545,
+        "lng":  129.1261
+    },
+    {
+        "id":  "busan_011",
+        "name":  "札嘎其市场",
+        "name_en":  "Jagalchi Market",
+        "district":  "中区",
+        "type":  "restaurant",
+        "category":  "海鲜市场",
+        "description":  "釜山代表性海鲜市场，可体验本地水产市场氛围和海鲜餐饮。",
+        "tags":  [
+                     "釜山",
+                     "海鲜",
+                     "市场",
+                     "美食"
+                 ],
+        "recommended_time":  [
+                                 "lunch",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  35.0968,
+        "lng":  129.0306
+    },
+    {
+        "id":  "busan_012",
+        "name":  "国际市场",
+        "name_en":  "Gukje Market",
+        "district":  "中区",
+        "type":  "shopping",
+        "category":  "传统市场",
+        "description":  "釜山中区大型传统市场，适合平价购物、寻找小吃和连接南浦洞路线。",
+        "tags":  [
+                     "釜山",
+                     "购物",
+                     "市场",
+                     "小吃"
+                 ],
+        "recommended_time":  [
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1016,
+        "lng":  129.0287
+    },
+    {
+        "id":  "busan_013",
+        "name":  "BIFF广场",
+        "name_en":  "BIFF Square",
+        "district":  "中区",
+        "type":  "restaurant",
+        "category":  "电影美食街",
+        "description":  "釜山电影节氛围浓厚的街区，聚集小吃、影院文化和南浦洞商业动线。",
+        "tags":  [
+                     "釜山",
+                     "小吃",
+                     "电影",
+                     "夜市"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0987,
+        "lng":  129.0288
+    },
+    {
+        "id":  "busan_014",
+        "name":  "富平罐头市场",
+        "name_en":  "Bupyeong Kkangtong Market",
+        "district":  "中区",
+        "type":  "restaurant",
+        "category":  "夜市美食",
+        "description":  "釜山中区知名夜市型市场，适合体验街头小吃和传统市场夜间氛围。",
+        "tags":  [
+                     "釜山",
+                     "夜市",
+                     "美食",
+                     "市场"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1014,
+        "lng":  129.0262
+    },
+    {
+        "id":  "busan_015",
+        "name":  "龙头山公园",
+        "name_en":  "Yongdusan Park",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "城市公园",
+        "description":  "釜山老城区代表公园，可连接釜山塔、南浦洞、国际市场等中区景点。",
+        "tags":  [
+                     "釜山",
+                     "公园",
+                     "城市",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1007,
+        "lng":  129.0325
+    },
+    {
+        "id":  "busan_016",
+        "name":  "釜山塔",
+        "name_en":  "Busan Tower",
+        "district":  "中区",
+        "type":  "attraction",
+        "category":  "城市观景台",
+        "description":  "位于龙头山公园的釜山地标观景塔，适合俯瞰港口和老城区。",
+        "tags":  [
+                     "釜山",
+                     "观景",
+                     "地标",
+                     "夜景"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  35.1012,
+        "lng":  129.0324
+    },
+    {
+        "id":  "busan_017",
+        "name":  "甘川文化村",
+        "name_en":  "Gamcheon Culture Village",
+        "district":  "沙下区",
+        "type":  "attraction",
+        "category":  "彩色文化村",
+        "description":  "釜山山坡上的彩色村落，以壁画、巷弄、观景点和艺术装置闻名。",
+        "tags":  [
+                     "釜山",
+                     "文化村",
+                     "拍照",
+                     "壁画"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0978,
+        "lng":  129.0102
+    },
+    {
+        "id":  "busan_018",
+        "name":  "多大浦海水浴场",
+        "name_en":  "Dadaepo Beach",
+        "district":  "沙下区",
+        "type":  "attraction",
+        "category":  "落日海滩",
+        "description":  "釜山西南部宽阔海滩，以落日、湿地和轻松的海边氛围著称。",
+        "tags":  [
+                     "釜山",
+                     "海滩",
+                     "落日",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0469,
+        "lng":  128.9665
+    },
+    {
+        "id":  "busan_019",
+        "name":  "多大浦梦之落照喷泉",
+        "name_en":  "Dadaepo Sunset Fountain of Dreams",
+        "district":  "沙下区",
+        "type":  "attraction",
+        "category":  "音乐喷泉",
+        "description":  "釜山多大浦海边的音乐喷泉区域，适合与落日海滩组合安排。",
+        "tags":  [
+                     "釜山",
+                     "喷泉",
+                     "夜景",
+                     "海边"
+                 ],
+        "recommended_time":  [
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0483,
+        "lng":  128.9668
+    },
+    {
+        "id":  "busan_020",
+        "name":  "松岛海水浴场",
+        "name_en":  "Songdo Beach",
+        "district":  "西区",
+        "type":  "attraction",
+        "category":  "海滨休闲",
+        "description":  "釜山老牌海水浴场，可连接云端步道、海上缆车和岩南公园。",
+        "tags":  [
+                     "釜山",
+                     "海滩",
+                     "散步",
+                     "亲海"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0764,
+        "lng":  129.0185
+    },
+    {
+        "id":  "busan_021",
+        "name":  "松岛云端步道",
+        "name_en":  "Songdo Cloud Walk",
+        "district":  "西区",
+        "type":  "attraction",
+        "category":  "海上步道",
+        "description":  "釜山松岛海边的海上步道，可近距离看海景和龟岛周边风光。",
+        "tags":  [
+                     "釜山",
+                     "海景",
+                     "步道",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0766,
+        "lng":  129.0244
+    },
+    {
+        "id":  "busan_022",
+        "name":  "松岛海上缆车",
+        "name_en":  "Songdo Marine Cable Car",
+        "district":  "西区",
+        "type":  "attraction",
+        "category":  "海上缆车",
+        "description":  "釜山松岛跨海缆车，可从高处欣赏海湾、海滩和岩南公园一带。",
+        "tags":  [
+                     "釜山",
+                     "缆车",
+                     "海景",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  35.0756,
+        "lng":  129.0216
+    },
+    {
+        "id":  "busan_023",
+        "name":  "岩南公园",
+        "name_en":  "Amnam Park",
+        "district":  "西区",
+        "type":  "attraction",
+        "category":  "海岸公园",
+        "description":  "釜山松岛附近的海岸公园，适合林间步道、海景观景和轻徒步。",
+        "tags":  [
+                     "釜山",
+                     "自然",
+                     "海岸",
+                     "徒步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0594,
+        "lng":  129.0206
+    },
+    {
+        "id":  "busan_024",
+        "name":  "白浅滩文化村",
+        "name_en":  "Huinnyeoul Culture Village",
+        "district":  "影岛区",
+        "type":  "cafe",
+        "category":  "海岸文化村",
+        "description":  "釜山影岛海岸悬崖上的文化村，聚集壁画、海景咖啡馆和沿海散步路线。",
+        "tags":  [
+                     "釜山",
+                     "文化村",
+                     "咖啡馆",
+                     "海景"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  35.0788,
+        "lng":  129.0446
+    },
+    {
+        "id":  "busan_025",
+        "name":  "太宗台",
+        "name_en":  "Taejongdae",
+        "district":  "影岛区",
+        "type":  "attraction",
+        "category":  "海岸地质公园",
+        "description":  "釜山影岛南端的海岸公园，以悬崖、灯塔、海景和森林步道闻名。",
+        "tags":  [
+                     "釜山",
+                     "海景",
+                     "自然",
+                     "徒步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0522,
+        "lng":  129.0873
+    },
+    {
+        "id":  "busan_026",
+        "name":  "国立海洋博物馆",
+        "name_en":  "National Maritime Museum",
+        "district":  "影岛区",
+        "type":  "attraction",
+        "category":  "博物馆",
+        "description":  "釜山影岛的大型海洋主题博物馆，适合雨天、亲子和了解韩国海洋文化。",
+        "tags":  [
+                     "釜山",
+                     "博物馆",
+                     "室内",
+                     "亲子"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  35.0787,
+        "lng":  129.0802
+    },
+    {
+        "id":  "busan_027",
+        "name":  "绝影海岸散步路",
+        "name_en":  "Jeoryeong Coastal Walk",
+        "district":  "影岛区",
+        "type":  "attraction",
+        "category":  "海岸步道",
+        "description":  "釜山影岛沿海步道，可与白浅滩文化村组合，欣赏港口与海岸风景。",
+        "tags":  [
+                     "釜山",
+                     "海岸",
+                     "散步",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.0752,
+        "lng":  129.0458
+    },
+    {
+        "id":  "busan_028",
+        "name":  "梵鱼寺",
+        "name_en":  "Beomeosa Temple",
+        "district":  "金井区",
+        "type":  "attraction",
+        "category":  "历史寺院",
+        "description":  "釜山金井山麓的代表性古寺，适合体验韩国佛教文化和山林氛围。",
+        "tags":  [
+                     "釜山",
+                     "寺庙",
+                     "历史",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.2836,
+        "lng":  129.0685
+    },
+    {
+        "id":  "busan_029",
+        "name":  "金井山城",
+        "name_en":  "Geumjeongsanseong Fortress",
+        "district":  "金井区",
+        "type":  "attraction",
+        "category":  "山城徒步",
+        "description":  "釜山金井山一带的历史山城路线，适合喜欢徒步和城市远景的游客。",
+        "tags":  [
+                     "釜山",
+                     "徒步",
+                     "历史",
+                     "山景"
+                 ],
+        "recommended_time":  [
+                                 "morning"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.2477,
+        "lng":  129.0556
+    },
+    {
+        "id":  "busan_030",
+        "name":  "温泉川",
+        "name_en":  "Oncheoncheon Stream",
+        "district":  "东莱区",
+        "type":  "attraction",
+        "category":  "城市水岸",
+        "description":  "釜山东莱一带的城市溪流步道，适合散步、骑行和轻松休息。",
+        "tags":  [
+                     "釜山",
+                     "散步",
+                     "公园",
+                     "本地"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1943,
+        "lng":  129.0837
+    },
+    {
+        "id":  "busan_031",
+        "name":  "东莱邑城",
+        "name_en":  "Dongnae Eupseong Fortress",
+        "district":  "东莱区",
+        "type":  "attraction",
+        "category":  "历史遗址",
+        "description":  "釜山东莱地区的历史城郭遗址，适合了解地方历史并安排短途散步。",
+        "tags":  [
+                     "釜山",
+                     "历史",
+                     "城墙",
+                     "散步"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.2041,
+        "lng":  129.089
+    },
+    {
+        "id":  "busan_032",
+        "name":  "西面商圈",
+        "name_en":  "Seomyeon Shopping District",
+        "district":  "釜山镇区",
+        "type":  "shopping",
+        "category":  "核心商圈",
+        "description":  "釜山交通便利的核心商圈，聚集购物、餐饮、地下街和夜间娱乐。",
+        "tags":  [
+                     "釜山",
+                     "购物",
+                     "美食",
+                     "夜生活"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening",
+                                 "night"
+                             ],
+        "duration_minutes":  150,
+        "indoor":  false,
+        "budget_level":  "medium",
+        "lat":  35.1579,
+        "lng":  129.0592
+    },
+    {
+        "id":  "busan_033",
+        "name":  "田浦咖啡街",
+        "name_en":  "Jeonpo Cafe Street",
+        "district":  "釜山镇区",
+        "type":  "cafe",
+        "category":  "咖啡街区",
+        "description":  "釜山西面附近的咖啡街，聚集独立咖啡馆、甜品店和街拍氛围。",
+        "tags":  [
+                     "釜山",
+                     "咖啡馆",
+                     "甜品",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "medium",
+        "lat":  35.1557,
+        "lng":  129.0636
+    },
+    {
+        "id":  "busan_034",
+        "name":  "三光寺",
+        "name_en":  "Samgwangsa Temple",
+        "district":  "釜山镇区",
+        "type":  "attraction",
+        "category":  "城市寺庙",
+        "description":  "釜山市区内知名寺庙，节庆灯饰时期尤其受欢迎，平时也适合安静参观。",
+        "tags":  [
+                     "釜山",
+                     "寺庙",
+                     "文化",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon",
+                                 "evening"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1757,
+        "lng":  129.0479
+    },
+    {
+        "id":  "busan_035",
+        "name":  "釜山市民公园",
+        "name_en":  "Busan Citizens Park",
+        "district":  "釜山镇区",
+        "type":  "attraction",
+        "category":  "城市公园",
+        "description":  "釜山市区大型公园，适合散步、休息和在西面周边安排轻松行程。",
+        "tags":  [
+                     "釜山",
+                     "公园",
+                     "散步",
+                     "亲子"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1685,
+        "lng":  129.0572
+    },
+    {
+        "id":  "busan_036",
+        "name":  "釜山博物馆",
+        "name_en":  "Busan Museum",
+        "district":  "南区",
+        "type":  "attraction",
+        "category":  "历史博物馆",
+        "description":  "展示釜山历史与文化的室内博物馆，适合雨天或想了解城市背景的行程。",
+        "tags":  [
+                     "釜山",
+                     "博物馆",
+                     "室内",
+                     "历史"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  true,
+        "budget_level":  "low",
+        "lat":  35.1297,
+        "lng":  129.0931
+    },
+    {
+        "id":  "busan_037",
+        "name":  "联合国纪念公墓",
+        "name_en":  "UN Memorial Cemetery in Korea",
+        "district":  "南区",
+        "type":  "attraction",
+        "category":  "历史纪念地",
+        "description":  "釜山南区重要纪念空间，环境安静，适合了解韩国战争相关历史。",
+        "tags":  [
+                     "釜山",
+                     "历史",
+                     "纪念地",
+                     "安静"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  90,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1275,
+        "lng":  129.0969
+    },
+    {
+        "id":  "busan_038",
+        "name":  "五六岛天空步道",
+        "name_en":  "Oryukdo Skywalk",
+        "district":  "南区",
+        "type":  "attraction",
+        "category":  "海岸展望台",
+        "description":  "釜山南区面向五六岛的海岸展望点，可欣赏悬崖、海浪和开阔海景。",
+        "tags":  [
+                     "釜山",
+                     "海景",
+                     "展望台",
+                     "拍照"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  60,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1018,
+        "lng":  129.1242
+    },
+    {
+        "id":  "busan_039",
+        "name":  "二妓台海岸步道",
+        "name_en":  "Igidae Coastal Walk",
+        "district":  "南区",
+        "type":  "attraction",
+        "category":  "海岸徒步",
+        "description":  "釜山南区沿海步道，可远眺广安大桥、海云台天际线和五六岛方向海景。",
+        "tags":  [
+                     "釜山",
+                     "徒步",
+                     "海景",
+                     "自然"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  180,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1306,
+        "lng":  129.1124
+    },
+    {
+        "id":  "busan_040",
+        "name":  "海东龙宫寺",
+        "name_en":  "Haedong Yonggungsa Temple",
+        "district":  "机张郡",
+        "type":  "attraction",
+        "category":  "海岸寺庙",
+        "description":  "釜山东北海岸的知名寺庙，建筑贴近海岸线，适合看海、参拜和拍照。",
+        "tags":  [
+                     "釜山",
+                     "寺庙",
+                     "海景",
+                     "文化"
+                 ],
+        "recommended_time":  [
+                                 "morning",
+                                 "afternoon"
+                             ],
+        "duration_minutes":  120,
+        "indoor":  false,
+        "budget_level":  "low",
+        "lat":  35.1884,
+        "lng":  129.2232
+    }
+]
